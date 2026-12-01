@@ -88,7 +88,7 @@ public class Web {
     }
 
     public static void copyImages() {
-        Arrays.stream(IMAGES_DIR.listFiles(file -> file.getName().endsWith(".png") || file.getName().endsWith(".svg"))).forEach(f -> copy(f, new File(TARGET_DIR, f.getName())));
+        Arrays.stream(IMAGES_DIR.listFiles(file -> file.getName().endsWith(".png") || file.getName().endsWith(".svg") || file.getName().endsWith(".jpg"))).forEach(f -> copy(f, new File(TARGET_DIR, f.getName())));
         System.out.println("Copied images");
     }
 

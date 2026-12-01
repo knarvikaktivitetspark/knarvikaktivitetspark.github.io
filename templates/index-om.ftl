@@ -25,7 +25,7 @@
 </div>
 
 <div class="text-center my-4">
-    <img src="stallane.png" class="img-fluid rounded shadow-sm" />
+    <img src="pumptrack.jpg" class="img-fluid rounded shadow-sm" />
 </div>
 
 <div class="text-start">
